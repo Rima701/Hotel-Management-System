@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Gallery</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Navbar */
+nav {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* Grid Layout */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 15px;
+    padding: 20px;
+}
+
+/* Image Box */
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.gallery img:hover {
+    transform: scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <h2>Hotel Gallery</h2>
+</nav>
+
+<h1>Explore Our Hotel</h1>
+
+<div class="gallery">
+
+    <!-- Rooms -->
+    <img src="https://images.unsplash.com/photo-1501117716987-ac8e1ecb210f1" alt="Room">
+    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="Room">
+    
+    <!-- Lobby -->
+    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa" alt="Lobby">
+    
+    <!-- Restaurant -->
+    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5" alt="Restaurant">
+    
+    <!-- Pool -->
+    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Pool">
+    
+    <!-- Hotel Exterior -->
+    <img src="https://images.unsplash.com/photo-1521783593447-5702b9bfd267" alt="Hotel">
+    
+</div>
+
+</body>
+</html>
+

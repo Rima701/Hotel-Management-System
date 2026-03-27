@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+}
+
+/* Center Box */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Payment Box */
+.payment-box {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.payment-box h2 {
+    text-align: center;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+.method-btn {
+    width: 48%;
+    padding: 10px;
+    margin: 5px 1%;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.card-btn {
+    background: #0072ff;
+    color: white;
+}
+
+.upi-btn {
+    background: green;
+    color: white;
+}
+
+.pay-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <div class="payment-box">
+
+        <h2>Payment</h2>
+
+        <!-- Method Selection -->
+        <button class="method-btn card-btn" onclick="showCard()">Card</button>
+        <button class="method-btn upi-btn" onclick="showUPI()">UPI</button>
+
+        <!-- Card Form -->
+        <div id="cardForm">
+            <input type="text" placeholder="Card Number">
+            <input type="text" placeholder="Card Holder Name">
+            <input type="text" placeholder="Expiry Date (MM/YY)">
+            <input type="text" placeholder="CVV">
+        </div>
+
+        <!-- UPI Form -->
+        <div id="upiForm" class="hidden">
+            <input type="text" placeholder="Enter UPI ID (example@upi)">
+        </div>
+
+        <button class="pay-btn" onclick="payNow()">Pay Now</button>
+
+    </div>
+</div>
+
+<script>
+function showCard() {
+    document.getElementById("cardForm").classList.remove("hidden");
+    document.getElementById("upiForm").classList.add("hidden");
+}
+
+function showUPI() {
+    document.getElementById("upiForm").classList.remove("hidden");
+    document.getElementById("cardForm").classList.add("hidden");
+}
+
+function payNow() {
+    alert("Payment Successful (Demo)");
+}
+</script>
+
+</body>
+</html>
+
+

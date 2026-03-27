@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Paradise</title>
+
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    background: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: orange;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+}
+
+/* About */
+.about {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Services */
+.services {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: #f4f4f4;
+}
+
+.service-box {
+    text-align: center;
+}
+
+/* Rooms */
+.rooms {
+    padding: 50px;
+    text-align: center;
+}
+
+.room-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.room {
+    width: 30%;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.room img {
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>Hotel Paradise</h2>
+    <ul>
+  
+  <li><a href="index.html">Home</a><li>
+  <li><a href="booking.html">Booking</a></li>
+  <li><a href="room.html">Room</a></li>
+ <li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+    </ul>
+
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Welcome to Luxury Hotel</h1>
+</section>
+
+<!-- About Section -->
+<section class="about">
+    <h2>About Our Hotel</h2>
+    <p>We provide the best luxury rooms with modern facilities and excellent services for a comfortable stay.</p>
+</section>
+
+<!-- Services -->
+<section class="services">
+    <div class="service-box">
+        <h3>📶 Free WiFi</h3>
+    </div>
+    <div class="service-box">
+        <h3>🍽️ Food Service</h3>
+    </div>
+    <div class="service-box">
+        <h3>🏊 Swimming Pool</h3>
+    </div>
+    <div class="service-box">
+        <h3>🚗 Parking</h3>
+    </div>
+</section>
+
+<!-- Featured Rooms -->
+<section class="rooms">
+    <h2>Featured Rooms</h2>
+
+    <div class="room-container">
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+            <h3>Single Room</h3>
+            <p>₹2000 / night</p>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+            <h3>Double Room</h3>
+            <p>₹3500 / night</p>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4">
+            <h3>Deluxe Room</h3>
+            <p>₹5000 / night</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>📍 Mumbai, India | 📞 +91 9876543210 | ✉ hotel@email.com</p>
+</footer>
+
+</body>
+</html>
+
+
